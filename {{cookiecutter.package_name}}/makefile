@@ -6,5 +6,5 @@ run: build
 	singularity exec --bind ./notebooks:/apps/notebooks --bind ./container_bashrc:/apps/container_bashrc {{cookiecutter.package_name}}.sif /bin/bash --rcfile /apps/container_bashrc
 {% else %}
 run: build
-	singularity shell --bind ./notebooks:/apps/notebooks  {{cookiecutter.package_name}}.sif
+	singularity shell  {{cookiecutter.package_name}}.sif
 {% endif %}
