@@ -1,4 +1,4 @@
-# Jupyter Singularity Template
+# Core Python Singularity Template
 
 Singularity イメージを作成するための Cookiecutter テンプレートです。
 Python、および最新の Python パッケージマネージャーである `uv` を含んだ環境を構築します。
